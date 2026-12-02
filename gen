@@ -78,6 +78,9 @@ case "$VERSION" in
     e5.8.*)
         BUILDER="${EMQX_BUILDER:-ghcr.io/emqx/emqx-builder/6.3-6:1.15.7-26.2.5.14-3-ubuntu22.04}"
         ;;
+    e5.9.*)
+        BUILDER="${EMQX_BUILDER:-ghcr.io/emqx/emqx-builder/6.3-6:1.18.3-27.3.4.2-11-ubuntu22.04}"
+        ;;
     e5.10.*)
         BUILDER="${EMQX_BUILDER:-ghcr.io/emqx/emqx-builder/6.1-8:1.18.3-27.3.4.2-8-ubuntu24.04}"
         ;;
